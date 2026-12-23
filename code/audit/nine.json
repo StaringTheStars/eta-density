@@ -1,0 +1,9 @@
+{
+  "symbolic": {
+    "ring": "F2[X,Y,a,b,d,e,p,q,l,t]",
+    "N3": true,
+    "N6": true,
+    "N7": true,
+    "cutoff": null
+  }
+}
