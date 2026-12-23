@@ -1,0 +1,645 @@
+{
+  "orbit": {
+    "states": 32768,
+    "functionals": 512,
+    "density_distribution": {
+      "0": 1,
+      "1/16": 9,
+      "1/8": 179,
+      "15/128": 128,
+      "17/128": 128,
+      "3/16": 3,
+      "3/32": 40,
+      "5/32": 24
+    }
+  },
+  "normal_form_through": 202,
+  "direct_level4": {
+    "comparisons": 224,
+    "matrices_per_case": 512
+  },
+  "examples": [
+    {
+      "degree": 3,
+      "term": [
+        2,
+        1
+      ],
+      "length": 1,
+      "rank_h": 0,
+      "r": 0,
+      "delta": 0,
+      "density": "15/128"
+    },
+    {
+      "degree": 4,
+      "term": [
+        3,
+        1
+      ],
+      "length": 2,
+      "rank_h": 0,
+      "r": 0,
+      "delta": 0,
+      "density": "31/256"
+    },
+    {
+      "degree": 4,
+      "term": [
+        2,
+        2
+      ],
+      "length": 2,
+      "rank_h": 0,
+      "r": 0,
+      "delta": 0,
+      "density": "1/8"
+    },
+    {
+      "degree": 7,
+      "term": [
+        4,
+        3
+      ],
+      "length": 9,
+      "rank_h": 2,
+      "r": 0,
+      "delta": 0,
+      "density": "32767/262144"
+    },
+    {
+      "degree": 8,
+      "term": [
+        4,
+        4
+      ],
+      "length": 12,
+      "rank_h": 4,
+      "r": 0,
+      "delta": 0,
+      "density": "1/8"
+    },
+    {
+      "degree": 10,
+      "term": [
+        3,
+        7
+      ],
+      "length": 18,
+      "rank_h": 8,
+      "r": 1,
+      "delta": 0,
+      "density": "33554431/268435456"
+    },
+    {
+      "degree": 10,
+      "term": [
+        5,
+        5
+      ],
+      "length": 20,
+      "rank_h": 8,
+      "r": 1,
+      "delta": 1,
+      "density": "1/8"
+    },
+    {
+      "degree": 11,
+      "term": [
+        6,
+        5
+      ],
+      "length": 25,
+      "rank_h": 12,
+      "r": 1,
+      "delta": 0,
+      "density": "8589934591/68719476736"
+    },
+    {
+      "degree": 12,
+      "term": [
+        4,
+        8
+      ],
+      "length": 28,
+      "rank_h": 15,
+      "r": 2,
+      "delta": 0,
+      "density": "274877906945/2199023255552"
+    }
+  ],
+  "direct_G26": [
+    {
+      "top": 3,
+      "length": 1,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        1,
+        1,
+        0
+      ],
+      "mean": "-1"
+    },
+    {
+      "top": 3,
+      "length": 1,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        7,
+        11,
+        14
+      ],
+      "mean": "1"
+    },
+    {
+      "top": 3,
+      "length": 1,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        1,
+        11,
+        4
+      ],
+      "mean": "1"
+    },
+    {
+      "top": 3,
+      "length": 1,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        13,
+        9,
+        0
+      ],
+      "mean": "1"
+    },
+    {
+      "top": 4,
+      "length": 2,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "1/2"
+    },
+    {
+      "top": 4,
+      "length": 2,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        6,
+        12,
+        2
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 4,
+      "length": 2,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        4,
+        12
+      ],
+      "mean": "1/2"
+    },
+    {
+      "top": 4,
+      "length": 2,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        10,
+        10,
+        4
+      ],
+      "mean": "1/2"
+    },
+    {
+      "top": 5,
+      "length": 4,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "-1/8"
+    },
+    {
+      "top": 5,
+      "length": 3,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        2,
+        14
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 5,
+      "length": 4,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        12,
+        10,
+        8
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 5,
+      "length": 4,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        12,
+        12,
+        6
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 6,
+      "length": 6,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "-1/32"
+    },
+    {
+      "top": 6,
+      "length": 6,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        8,
+        14,
+        4
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 6,
+      "length": 6,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        2,
+        6,
+        6
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 6,
+      "length": 6,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        4,
+        14,
+        8
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 7,
+      "length": 8,
+      "h_rank": 2,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 7,
+      "length": 9,
+      "h_rank": 2,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        6,
+        10,
+        14
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 7,
+      "length": 8,
+      "h_rank": 2,
+      "r": 0,
+      "delta": 1,
+      "coset": [
+        4,
+        2,
+        2
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 7,
+      "length": 8,
+      "h_rank": 2,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        10,
+        4
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 8,
+      "length": 12,
+      "h_rank": 4,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 8,
+      "length": 12,
+      "h_rank": 4,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        10,
+        14,
+        12
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 8,
+      "length": 12,
+      "h_rank": 3,
+      "r": 0,
+      "delta": 1,
+      "coset": [
+        2,
+        10,
+        8
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 8,
+      "length": 12,
+      "h_rank": 4,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        10,
+        0,
+        12
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 9,
+      "length": 12,
+      "h_rank": 6,
+      "r": 0,
+      "delta": 1,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 11,
+      "term": [
+        1,
+        10
+      ],
+      "length": 9,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "1/256"
+    },
+    {
+      "top": 9,
+      "term": [
+        2,
+        7
+      ],
+      "length": 12,
+      "h_rank": 4,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "1/2048"
+    },
+    {
+      "top": 10,
+      "term": [
+        2,
+        8
+      ],
+      "length": 14,
+      "h_rank": 5,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 9,
+      "term": [
+        3,
+        6
+      ],
+      "length": 15,
+      "h_rank": 6,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 8,
+      "term": [
+        3,
+        5
+      ],
+      "length": 12,
+      "h_rank": 4,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "1/2048"
+    },
+    {
+      "top": 8,
+      "term": [
+        5,
+        3
+      ],
+      "length": 12,
+      "h_rank": 4,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "1/2048"
+    },
+    {
+      "top": 8,
+      "term": [
+        4,
+        4
+      ],
+      "length": 12,
+      "h_rank": 4,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 8,
+      "term": [
+        6,
+        2
+      ],
+      "length": 10,
+      "h_rank": 3,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 7,
+      "term": [
+        2,
+        5
+      ],
+      "length": 8,
+      "h_rank": 2,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "1/128"
+    },
+    {
+      "top": 6,
+      "term": [
+        2,
+        4
+      ],
+      "length": 6,
+      "h_rank": 1,
+      "r": 0,
+      "delta": 0,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    },
+    {
+      "top": 6,
+      "term": [
+        3,
+        3
+      ],
+      "length": 6,
+      "h_rank": 0,
+      "r": 0,
+      "delta": 1,
+      "coset": [
+        0,
+        0,
+        0
+      ],
+      "mean": "0"
+    }
+  ]
+}

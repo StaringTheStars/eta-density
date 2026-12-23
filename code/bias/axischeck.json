@@ -1,0 +1,12 @@
+{
+  "comparisons": {
+    "whole_grid": 187,
+    "special_or_tail": 30,
+    "axis_shifts": 5600,
+    "axis_nonzero_centres": 96
+  },
+  "defects": {
+    "0": 93,
+    "1": 6
+  }
+}

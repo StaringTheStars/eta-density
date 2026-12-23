@@ -1,0 +1,79 @@
+{
+  "leading": [
+    {
+      "prime": 3,
+      "states": 8,
+      "reverse": 8,
+      "shift": 10,
+      "hecke": 5,
+      "product": 10,
+      "residual": 0
+    },
+    {
+      "prime": 5,
+      "states": 8,
+      "reverse": 8,
+      "shift": 8,
+      "hecke": 4,
+      "product": 8,
+      "residual": 0
+    }
+  ],
+  "bands": [
+    {
+      "loss": 2,
+      "rhs": [
+        14,
+        10
+      ],
+      "normalized": 12,
+      "forward": 19
+    },
+    {
+      "loss": 4,
+      "rhs": [
+        26,
+        22
+      ],
+      "normalized": 22,
+      "forward": 35
+    },
+    {
+      "loss": 6,
+      "rhs": [
+        46,
+        43
+      ],
+      "normalized": 44,
+      "forward": 57
+    },
+    {
+      "loss": 8,
+      "rhs": [
+        56,
+        54
+      ],
+      "normalized": 54,
+      "forward": 78
+    }
+  ],
+  "inverse": [
+    8,
+    19,
+    37,
+    57
+  ],
+  "weight": [
+    {
+      "prime": 3,
+      "states": 18,
+      "drop": 1
+    },
+    {
+      "prime": 5,
+      "states": 49,
+      "drop": 2
+    }
+  ],
+  "finite": 12150
+}
