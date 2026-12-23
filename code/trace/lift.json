@@ -1,0 +1,52 @@
+[
+  {
+    "layer": 1,
+    "rank": 2,
+    "checks": 15
+  },
+  {
+    "layer": 2,
+    "rank": 4,
+    "checks": 30
+  },
+  {
+    "layer": 3,
+    "rank": 6,
+    "checks": 45
+  },
+  {
+    "layer": 4,
+    "rank": 8,
+    "checks": 60
+  },
+  {
+    "layer": 5,
+    "rank": 10,
+    "checks": 75
+  },
+  {
+    "layer": 6,
+    "rank": 12,
+    "checks": 90
+  },
+  {
+    "layer": 7,
+    "rank": 14,
+    "checks": 105
+  },
+  {
+    "layer": 8,
+    "rank": 16,
+    "checks": 120
+  },
+  {
+    "layer": 9,
+    "rank": 18,
+    "checks": 135
+  },
+  {
+    "layer": 10,
+    "rank": 20,
+    "checks": 150
+  }
+]
