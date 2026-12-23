@@ -1,0 +1,33 @@
+{
+  "identities": [
+    {
+      "prime": 3,
+      "layer": 0,
+      "rank": 19,
+      "states": 28,
+      "rows": 77
+    },
+    {
+      "prime": 3,
+      "layer": 1,
+      "rank": 51,
+      "states": 104,
+      "rows": 205
+    },
+    {
+      "prime": 5,
+      "layer": 0,
+      "rank": 39,
+      "states": 50,
+      "rows": 157
+    },
+    {
+      "prime": 5,
+      "layer": 1,
+      "rank": 107,
+      "states": 159,
+      "rows": 429
+    }
+  ],
+  "matrix_samples": 930
+}
